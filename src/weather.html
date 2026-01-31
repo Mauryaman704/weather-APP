@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="cloudy.png">
+    <link rel="stylesheet" href="./output.css">
+    <link:js>weather.js</link:js>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>WeatherApp</title>
+</head>
+<body class="bg-[#000000]">
+    <!-- weather App card -->
+    <div class="card w-full max-w-md h-auto bg-linear-to-b from-sky-400 to-red-500 m-auto mt-20 rounded-xl flex flex-col items-center p-8 gap-6">
+        
+        <div class="search flex">
+            <input class="flex-1 p-4 text-black bg-white rounded-l-3xl shadow-lg focus:outline-none h-[50px]" type="text" placeholder="Enter City Name" spellcheck="false">
+            <button class="bg-white rounded-r-3xl shadow-lg cursor-pointer p-2 h-[50px] flex items-center hover:bg-blue-200">
+                <i class="fas fa-search text-gray-500 text-[18px]"></i>
+            </button>
+      </div>
+
+      <div class="weather flex flex-col items-center text-white">
+        <i class="fa-solid fa-cloud-sun-rain text-7xl mb-4"></i>
+        <div class="text-center">
+            <h1 class="tempt text-4xl font-bold">22 °C</h1>
+            <p class="city text-xl font-bold">New York</p>
+        </div>
+      </div>
+
+      <div class="details flex flex-row justify-between w-full mt-6 font-bold text-white">
+        <div class="windspeed">
+            <i class="fa-solid fa-wind text-3xl text-sky-500"></i>
+            <p>windspeed</p>
+            <p>10 km/h</p>
+        </div>
+        <div class="Humidity">
+            <i class="fa-solid fa-droplet text-3xl text--600"></i>
+            <p>Humidity</p>
+            <p>78 %</p>
+         </div>
+         <div class="Precipitaion">
+            <i class="fa-solid fa-cloud-showers-heavy text-3xl text-blue-500"></i>
+            <p>Precipitation</p>
+            <p>12 %</p>
+         </div>
+      </div>
+    </div>  
+</body>
+</html>
